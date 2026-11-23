@@ -2,3 +2,4 @@
 - [Наша команда](https://github.com/monin-1-lab/Docs/wiki/Our-team)
 - Предстоящие события
   - [События Января](https://github.com/monin-1-lab/Docs/wiki/%D0%A1%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F-%D0%AF%D0%BD%D0%B2%D0%B0%D1%80%D1%8F)
+  - [События Февраля](https://github.com/monin-1-lab/Docs/wiki/%D0%A1%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F-%D0%A4%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F)
